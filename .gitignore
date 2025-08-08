@@ -1,0 +1,67 @@
+# Build outputs
+dist/
+dist_*/
+build/
+Transcriber/
+*.exe
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Models and data
+models/
+*.pt
+
+# Logs
+*.log
+transcription_debug.log
+output.log
+
+# Temporary files
+temp_whisper/
+share/
+
+# Development configuration files
+CLAUDE.md
+.claude/
+*.md.bak
+.dev/
+.config/
+dev-*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files  
+.vscode/
+.idea/
+
+# Virtual environment
+venv/
+env/
+.env
+
+# OS generated files
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+.project
+.externalToolBuilders/
+.cproject
+.autotools_project
+.factorypath
+.buildpath
+.target
+.tern-project
+.texlipse
+.springBeans
+.recommenders/
